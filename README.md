@@ -12,7 +12,7 @@ Short-term rental hosts, property investors, and tourism analysts in Cape Town n
 ![Exploratory Data Analysis](eda_cape_town_pricing.png)
 
 * **Atlantic Seaboard & Luxury Ward Premiums:** **Ward 62** (`R4,160.05/night`, 508 listings) and **Ward 54** (`R4,049.43/night`, 2,509 listings) command the highest average nightly rates, while **Ward 115** (Cape Town CBD / Foreshore / Green Point) leads market volume with **4,318 listings** and **148,555 reviews** (`R2,843.52/night`).
-* **Property Capacity Scaling:** Median nightly prices scale steeply with regex-extracted bedroom count—rising from ~`R1,200` (1 bedroom) to ~`R2,500` (2 bedrooms), ~`R3,800` (3 bedrooms), and ~`R6,900` (5 bedrooms).
+* **Property Capacity Scaling:** Median nightly prices scale steeply with regex-extracted bedroom count-rising from ~`R1,200` (1 bedroom) to ~`R2,500` (2 bedrooms), ~`R3,800` (3 bedrooms), and ~`R6,900` (5 bedrooms).
 
 ## Predictive Pricing Model Comparison
 Evaluated on a 20% hold-out test set (`4,099` properties):
