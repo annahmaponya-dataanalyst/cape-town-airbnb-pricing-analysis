@@ -25,9 +25,9 @@ Evaluated on a 20% hold-out test set (`4,099` properties):
 ![Model Results and Feature Importance](model_cape_town_pricing.png)
 
 ## Key Price Drivers & Recommendations
-1. **Bathroom & Capacity Ratios Matter Most:** Regex-extracted `baths` ranked as the #1 driver of nightly pricing (`> 0.43` feature importance), outperforming raw bedroom count-indicating that en-suite/multi-bathroom layouts justify significant rate premiums[cite: 23].
-2. **Micro-Location Precision:** Continuous `longitude` and `latitude` coordinates ranked #2 and #3, capturing coastal proximity premiums within the same municipal ward[cite: 23].
-3. **Interactive Market Exploration:** *(Add your Tableau Public link here once published!)*
+1. **Bathroom & Capacity Ratios Matter Most:** Regex-extracted `baths` ranked as the #1 driver of nightly pricing (`> 0.43` feature importance), outperforming raw bedroom count-indicating that en-suite/multi-bathroom layouts justify significant rate premiums.
+2. **Micro-Location Precision:** Continuous `longitude` and `latitude` coordinates ranked #2 and #3, capturing coastal proximity premiums within the same municipal ward.
+3. * **Interactive Market Exploration:** [Explore the Live Cape Town Airbnb Pricing Dashboard on Tableau Public]https://public.tableau.com/views/CapeTownShort-TermRentalPricingMarketAnalysis/CapeTownShort-TermRentalPricingMarketAnalysis?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ## Tools Used
 * **Python:** `pandas`, `NumPy`, `scikit-learn`, `Matplotlib`, `Seaborn`, `sqlite3`
